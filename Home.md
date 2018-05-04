@@ -9,6 +9,5 @@ Wiki-a probatzen!!
 
 ***
 
-Irudia:
-![](C:\Users\irakaslea\Documents\images.png)
+
 
