@@ -1,13 +1,8 @@
-# Welcome to the KaixoMundua wiki!
-## azpititulua
-### azpi-azpi titulua
-Wiki-a probatzen!!
+# Welcome to Erronka X wiki!
+## IDEAL metodogia erabiliko dugu
 
-* Textua 1
-* Textua 2
+IDEAL orrialdean metodologikoki emandako pausuak azalduko ditugu.
 
-
-***
 
 
 
